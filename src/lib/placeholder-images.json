@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Futuristic earth view from orbit with data nodes",
+      "imageUrl": "https://images.unsplash.com/photo-1678287937440-c4c7a0ce7fcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlYXJ0aCUyMG9yYml0fGVufDB8fHx8MTc2ODk3NzE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "earth orbit"
+    },
+    {
+      "id": "algiers",
+      "description": "Algiers white architecture at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1714948817459-319d9bef9dce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxBbGdpZXJzJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2ODk3NzczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Algiers architecture"
+    },
+    {
+      "id": "tokyo",
+      "description": "Tokyo neon district street view",
+      "imageUrl": "https://images.unsplash.com/photo-1581250190370-6368e32dbcb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxUb2t5byUyMG5lb258ZW58MHx8fHwxNzY4OTc3NzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Tokyo neon"
+    },
+    {
+      "id": "maldives",
+      "description": "Maldives overwater bungalows in bioluminescent water",
+      "imageUrl": "https://images.unsplash.com/photo-1698726654908-834d3a5330d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxNYWxkaXZlcyUyMHdhdGVyfGVufDB8fHx8MTc2ODk3NzczM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Maldives water"
+    }
+  ]
 }
